@@ -1,0 +1,618 @@
+{
+  "安徽省": {
+    "adcode": "340000",
+    "totalFound": 2035,
+    "points": [
+      {
+        "name": "山黄智慧储能共享电站",
+        "fullName": "山黄智慧储能共享电站",
+        "type": "storage",
+        "coord": [
+          117.8948,
+          32.3377
+        ],
+        "capacity": "154.6 MW"
+      },
+      {
+        "name": "Sungrow Hu…",
+        "fullName": "Sungrow Huainan Solar Farm",
+        "type": "solar",
+        "coord": [
+          116.5954,
+          32.5819
+        ],
+        "capacity": "40 MW"
+      },
+      {
+        "name": "浪波塘",
+        "fullName": "浪波塘",
+        "type": "solar",
+        "coord": [
+          117.6183,
+          31.9062
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "信义光伏电站",
+        "fullName": "信义光伏电站",
+        "type": "solar",
+        "coord": [
+          117.7577,
+          31.4322
+        ],
+        "capacity": "100 MW"
+      },
+      {
+        "name": "合肥晶澳太阳能科技有…",
+        "fullName": "合肥晶澳太阳能科技有限公司",
+        "type": "solar",
+        "coord": [
+          117.1145,
+          31.8089
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "北京市": {
+    "adcode": "110000",
+    "totalFound": 26,
+    "points": [
+      {
+        "name": "八达岭太阳能热发电站",
+        "fullName": "八达岭太阳能热发电站",
+        "type": "solar",
+        "coord": [
+          115.9373,
+          40.3828
+        ],
+        "capacity": "1 MW"
+      },
+      {
+        "name": "华电太阳能科技发展有…",
+        "fullName": "华电太阳能科技发展有限公司",
+        "type": "solar",
+        "coord": [
+          116.7449,
+          40.4434
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          116.0129,
+          39.6122
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          116.1048,
+          40.1921
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          116.435,
+          39.8251
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "福建省": {
+    "adcode": "350000",
+    "totalFound": 24,
+    "points": [
+      {
+        "name": "浯源光伏电站",
+        "fullName": "浯源光伏电站",
+        "type": "solar",
+        "coord": [
+          117.7072,
+          24.1693
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          118.6306,
+          27.4226
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          118.8586,
+          27.5962
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          118.4023,
+          24.4964
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          119.517,
+          25.9968
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "广东省": {
+    "adcode": "440000",
+    "totalFound": 216,
+    "points": [
+      {
+        "name": "和平易储能源",
+        "fullName": "和平易储能源",
+        "type": "storage",
+        "coord": [
+          114.9246,
+          24.5183
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "汕头太阳能发电场",
+        "fullName": "汕头太阳能发电场",
+        "type": "solar",
+        "coord": [
+          116.7323,
+          23.3258
+        ],
+        "capacity": "17 MW"
+      },
+      {
+        "name": "广东粤电茂名露天矿林…",
+        "fullName": "广东粤电茂名露天矿林光互补",
+        "type": "solar",
+        "coord": [
+          110.893,
+          21.7487
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏扶贫发电站",
+        "fullName": "光伏扶贫发电站",
+        "type": "solar",
+        "coord": [
+          115.7578,
+          23.8755
+        ],
+        "capacity": "30 MW"
+      },
+      {
+        "name": "连南光伏电站",
+        "fullName": "连南光伏电站",
+        "type": "solar",
+        "coord": [
+          112.3412,
+          24.626
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "湖北省": {
+    "adcode": "420000",
+    "totalFound": 330,
+    "points": [
+      {
+        "name": "储能站",
+        "fullName": "",
+        "type": "storage",
+        "coord": [
+          115.5085,
+          30.0594
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "湖北京能京堰新能源",
+        "fullName": "湖北京能京堰新能源",
+        "type": "solar",
+        "coord": [
+          111.303,
+          32.7845
+        ],
+        "capacity": "100 MW"
+      },
+      {
+        "name": "湖北省麻城市金伏太阳…",
+        "fullName": "湖北省麻城市金伏太阳能电力有限公司",
+        "type": "solar",
+        "coord": [
+          114.9129,
+          31.1001
+        ],
+        "capacity": "110 MW"
+      },
+      {
+        "name": "天门追日青山分布式地…",
+        "fullName": "天门追日青山分布式地面电站",
+        "type": "solar",
+        "coord": [
+          112.9289,
+          30.6862
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "天门市净潭乡蒋场村农…",
+        "fullName": "天门市净潭乡蒋场村农光互补光伏电站",
+        "type": "solar",
+        "coord": [
+          113.4241,
+          30.6471
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "江苏省": {
+    "adcode": "320000",
+    "totalFound": 407,
+    "points": [
+      {
+        "name": "储能站",
+        "fullName": "",
+        "type": "storage",
+        "coord": [
+          118.9863,
+          33.8048
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "贞观山灰场光伏电站",
+        "fullName": "贞观山灰场光伏电站",
+        "type": "solar",
+        "coord": [
+          119.6625,
+          32.0903
+        ],
+        "capacity": "33.35 MW"
+      },
+      {
+        "name": "国家电投北京公司宿迁…",
+        "fullName": "国家电投北京公司宿迁郑楼光伏电站",
+        "type": "solar",
+        "coord": [
+          118.4664,
+          33.8065
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "华能太仓发电有限责任…",
+        "fullName": "华能太仓发电有限责任公司灰场光伏项目",
+        "type": "solar",
+        "coord": [
+          121.1822,
+          31.6655
+        ],
+        "capacity": "50 MW"
+      },
+      {
+        "name": "九洲光伏发电场",
+        "fullName": "九洲光伏发电场",
+        "type": "solar",
+        "coord": [
+          119.8982,
+          31.5543
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "内蒙古自治区": {
+    "adcode": "150000",
+    "totalFound": 450,
+    "points": [
+      {
+        "name": "储能站",
+        "fullName": "",
+        "type": "storage",
+        "coord": [
+          104.6627,
+          40.1621
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "储能站",
+        "fullName": "",
+        "type": "storage",
+        "coord": [
+          108.8347,
+          40.3949
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "Wuhai Sola…",
+        "fullName": "Wuhai Solar Updraft Power Station",
+        "type": "solar",
+        "coord": [
+          106.8301,
+          39.7673
+        ],
+        "capacity": "200 kW"
+      },
+      {
+        "name": "内蒙古盾安光伏电力有…",
+        "fullName": "内蒙古盾安光伏电力有限公司",
+        "type": "solar",
+        "coord": [
+          107.0206,
+          41.0591
+        ],
+        "capacity": "50 MW"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          105.6274,
+          38.654
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "四川省": {
+    "adcode": "510000",
+    "totalFound": 125,
+    "points": [
+      {
+        "name": "中江县南华100MW…",
+        "fullName": "中江县南华100MW/200MWH电网侧新型储能项目",
+        "type": "storage",
+        "coord": [
+          104.7087,
+          30.9906
+        ],
+        "capacity": "100 MW"
+      },
+      {
+        "name": "万家山光伏发电站",
+        "fullName": "万家山光伏发电站",
+        "type": "solar",
+        "coord": [
+          101.8417,
+          26.6015
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          100.0269,
+          31.6293
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          102.9959,
+          33.751
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "光伏站",
+        "fullName": "",
+        "type": "solar",
+        "coord": [
+          101.409,
+          27.5702
+        ],
+        "capacity": "yes"
+      }
+    ]
+  },
+  "山东省": {
+    "adcode": "370000",
+    "totalFound": 527,
+    "points": [
+      {
+        "name": "北海经济开发区100…",
+        "fullName": "北海经济开发区100MW/200MWh储能电站",
+        "type": "storage",
+        "coord": [
+          117.9409,
+          38.0169
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "新源智储山东沂水独立…",
+        "fullName": "新源智储山东沂水独立储能电站",
+        "type": "storage",
+        "coord": [
+          118.6546,
+          35.7365
+        ],
+        "capacity": "100 MW"
+      },
+      {
+        "name": "Dezhou Din…",
+        "fullName": "Dezhou Dingzhuang Floating Solar Farm",
+        "type": "solar",
+        "coord": [
+          116.471,
+          37.3294
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "昌邑天沐新能源科技有…",
+        "fullName": "昌邑天沐新能源科技有限公司",
+        "type": "solar",
+        "coord": [
+          119.3902,
+          36.9105
+        ],
+        "capacity": "12 MW"
+      },
+      {
+        "name": "微山鑫能光伏电力有限…",
+        "fullName": "微山鑫能光伏电力有限公司微山采煤沉陷区光伏领跑技术基地鑫能傅村50MW光伏发电项目",
+        "type": "solar",
+        "coord": [
+          117.0808,
+          34.8439
+        ],
+        "capacity": "50 MW"
+      }
+    ]
+  },
+  "新疆维吾尔自治区": {
+    "adcode": "650000",
+    "totalFound": 756,
+    "points": [
+      {
+        "name": "深能若羌祁曼风电场储…",
+        "fullName": "深能若羌祁曼风电场储能电站",
+        "type": "storage",
+        "coord": [
+          90.2443,
+          38.1632
+        ],
+        "capacity": "10 MW"
+      },
+      {
+        "name": "立新智观储能电站",
+        "fullName": "立新智观储能电站",
+        "type": "storage",
+        "coord": [
+          88.3913,
+          38.9856
+        ],
+        "capacity": "160 MW"
+      },
+      {
+        "name": "Shanshan",
+        "fullName": "Shanshan",
+        "type": "solar",
+        "coord": [
+          90.0051,
+          42.9747
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "太阳能发电厂",
+        "fullName": "太阳能发电厂",
+        "type": "solar",
+        "coord": [
+          80.5981,
+          43.956
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "Qiquanhu",
+        "fullName": "Qiquanhu",
+        "type": "solar",
+        "coord": [
+          89.3769,
+          43.1276
+        ],
+        "capacity": "20 MW"
+      }
+    ]
+  },
+  "浙江省": {
+    "adcode": "330000",
+    "totalFound": 157,
+    "points": [
+      {
+        "name": "城北储能电站",
+        "fullName": "城北储能电站",
+        "type": "storage",
+        "coord": [
+          120.231,
+          29.7702
+        ],
+        "capacity": "100 MW"
+      },
+      {
+        "name": "储能站",
+        "fullName": "",
+        "type": "storage",
+        "coord": [
+          120.8034,
+          30.0268
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "太阳能",
+        "fullName": "太阳能",
+        "type": "solar",
+        "coord": [
+          119.0001,
+          29.0321
+        ],
+        "capacity": "yes"
+      },
+      {
+        "name": "太阳能",
+        "fullName": "太阳能",
+        "type": "solar",
+        "coord": [
+          118.7751,
+          28.9084
+        ],
+        "capacity": ""
+      },
+      {
+        "name": "太阳能",
+        "fullName": "太阳能",
+        "type": "solar",
+        "coord": [
+          118.5738,
+          28.6478
+        ],
+        "capacity": "yes"
+      }
+    ]
+  }
+}
